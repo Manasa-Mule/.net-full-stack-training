@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Information</title>
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+        p {
+            color: #555;
+            font-size: 16px;
+        }
+        #heading {
+            color: blue;
+            text-align: center;
+        }
+        .course {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        h1, h2 {
+            color: darkblue;
+        }
+        div p {
+            font-style: italic;
+        }
+        div > p {
+            color: darkgreen;
+        }
+        h2 + p {
+            font-weight: bold;
+        }
+        h2 ~ p {
+            text-decoration: underline;
+        }
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+        button:hover {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+        input:focus {
+            background-color: lightyellow;
+        }
+        li:first-child {
+            color: red;
+        }
+        li:last-child {
+            color: blue;
+        }
+        li:nth-child(2) {
+            background-color: lightyellow;
+        }
+        .description::first-letter {
+            color: red;
+            font-size: 25px;
+        }
+        .description::first-line {
+            font-weight: bold;
+        }
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+        .register {
+            background-color: #f0f8ff;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Course Information</h1>
+    <div class="course">
+        <h2>HTML and CSS</h2>
+        <p class="description">
+            HTML is used to create webpages.
+            CSS is used to style webpages.
+        </p>
+        <p>Duration: 2 Months</p>
+        <p>Level: Beginner</p>
+    </div>
+    <h2>Available Courses</h2>
+    <ul>
+        <li>HTML and CSS</li>
+        <li>Java Programming</li>
+        <li>Python Programming</li>
+        <li>Web Development</li>
+    </ul>
+    <h2>Student Details</h2>
+    <p>Name: Manasa Mule</p>
+    <p>Branch: Information Technology</p>
+    <p>College: Seshadri Rao Gudlavalleru Engineering College</p>
+    <div class="register">
+        <h2>Course Registration</h2>
+        <form>
+            <label>Student Name:</label><br><br>
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+            <label>Email:</label><br><br>
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+            <label>Select Course:</label><br><br>
+            <select>
+                <option>HTML and CSS</option>
+                <option>Java</option>
+                <option>Python</option>
+            </select>
+            <br><br>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+    <h2>Learn More</h2>
+    <p>
+        Visit
+        <a href="https://www.w3schools.com" target="_blank">
+            W3Schools
+        </a>
+        to learn web development.
+    </p>
+</body>
+</html>

@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #eef2f7;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b5e;
+            margin-bottom: 30px;
+        }
+
+        #products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #263b5e;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+            color: #444;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .rating {
+            color: #e69500;
+            font-weight: bold;
+        }
+
+        #loading {
+            text-align: center;
+            font-size: 18px;
+            color: #555;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <p id="loading">Loading Products...</p>
+
+    <div id="products"></div>
+
+    <script>
+
+        async function getProducts() {
+
+            try {
+
+                let response = await fetch("https://dummyjson.com/products");
+
+                let data = await response.json();
+
+                let products = data.products;
+
+                let container = document.getElementById("products");
+
+                document.getElementById("loading").style.display = "none";
+
+                products.forEach(product => {
+
+                    let card = document.createElement("div");
+
+                    card.className = "card";
+
+                    card.innerHTML = `
+
+                        <img src="${product.thumbnail}" alt="${product.title}">
+
+                        <h3>${product.title}</h3>
+
+                        <p><b>Description:</b> ${product.description}</p>
+
+                        <p class="rating">Rating: ⭐ ${product.rating}</p>
+
+                        <p><b>Discount:</b> ${product.discountPercentage}%</p>
+
+                        <p class="price">Price: $${product.price}</p>
+
+                        <p><b>Category:</b> ${product.category}</p>
+
+                        <p><b>Brand:</b> ${product.brand || "Not Available"}</p>
+
+                    `;
+
+                    container.appendChild(card);
+
+                });
+
+            }
+
+            catch (error) {
+
+                document.getElementById("loading").innerText =
+                    "Unable to Load Products!";
+
+                console.log(error);
+
+            }
+
+        }
+
+        getProducts();
+
+    </script>
+
+</body>
+
+</html>

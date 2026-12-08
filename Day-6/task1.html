@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology Search</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #eef2f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            width: 420px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #263b5e;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            flex: 1;
+            padding: 11px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        input:focus {
+            border-color: #4169e1;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            background-color: #4169e1;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #294bb5;
+        }
+
+        ol {
+            padding-left: 35px;
+        }
+
+        li {
+            background-color: #f1f4fa;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            color: #333;
+        }
+
+        #result {
+            text-align: center;
+            color: red;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        #clear {
+            background-color: #777;
+        }
+
+        #clear:hover {
+            background-color: #555;
+        }
+
+        #suggestions {
+            list-style: none;
+            padding: 0;
+            margin-top: -15px;
+            margin-bottom: 15px;
+        }
+
+        #suggestions li {
+            background-color: white;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        #suggestions li:hover {
+            background-color: #e8edff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Technology Search</h2>
+
+        <p class="description">Search programming languages</p>
+
+        <div class="search-box">
+
+            <input type="text" id="search" placeholder="Search here..." oninput="showSuggestions()">
+
+            <button onclick="searchItems()">Search</button>
+
+            <button id="clear" onclick="clearSearch()">Clear</button>
+
+        </div>
+
+        <ul id="suggestions"></ul>
+
+        <ol id="list">
+            <li>Java</li>
+            <li>Python</li>
+            <li>C</li>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>SQL</li>
+        </ol>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script>
+
+        let items = [
+            "Java",
+            "Python",
+            "C",
+            "C++",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "SQL"
+        ];
+
+        function showSuggestions() {
+
+            let search = document.getElementById("search").value.toLowerCase();
+
+            let suggestions = document.getElementById("suggestions");
+
+            suggestions.innerHTML = "";
+
+            if (search === "") {
+                return;
+            }
+
+            let filteredItems = items.filter(item =>
+                item.toLowerCase().startsWith(search)
+            );
+
+            filteredItems.forEach(item => {
+
+                let li = document.createElement("li");
+
+                li.textContent = item;
+
+                li.onclick = function() {
+
+                    document.getElementById("search").value = item;
+
+                    suggestions.innerHTML = "";
+
+                    searchItems();
+
+                };
+
+                suggestions.appendChild(li);
+
+            });
+
+        }
+
+        function searchItems() {
+
+            let search = document.getElementById("search").value.toLowerCase();
+
+            let list = document.getElementById("list");
+
+            let result = document.getElementById("result");
+
+            let suggestions = document.getElementById("suggestions");
+
+            suggestions.innerHTML = "";
+
+            let filteredItems = items.filter(item =>
+                item.toLowerCase().includes(search)
+            );
+
+            list.innerHTML = "";
+
+            if (filteredItems.length > 0) {
+
+                filteredItems.forEach(item => {
+
+                    let li = document.createElement("li");
+
+                    li.textContent = item;
+
+                    list.appendChild(li);
+
+                });
+
+                result.innerHTML = "";
+
+            } else {
+
+                result.innerHTML = "No Matching Technology Found!";
+
+            }
+
+        }
+
+        function clearSearch() {
+
+            document.getElementById("search").value = "";
+
+            document.getElementById("list").innerHTML = "";
+
+            items.forEach(item => {
+
+                let li = document.createElement("li");
+
+                li.textContent = item;
+
+                document.getElementById("list").appendChild(li);
+
+            });
+
+            document.getElementById("result").innerHTML = "";
+
+            document.getElementById("suggestions").innerHTML = "";
+
+        }
+
+        document.getElementById("search").addEventListener("keydown", function(e) {
+
+            if (e.key === "Enter") {
+
+                searchItems();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

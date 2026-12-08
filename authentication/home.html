@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container" style="width: 500px;">
+
+        <h1>Welcome Home!</h1>
+
+        <h2 id="welcome"></h2>
+
+        <p>You have successfully logged in.</p>
+
+        <hr style="margin: 20px 0;">
+
+        <h3>Dashboard</h3>
+
+        <p>Welcome to your personal dashboard!</p>
+
+        <div style="text-align: left; margin-top: 20px;">
+
+            <h3>My Profile</h3>
+            <p><b>Username:</b> <span id="username"></span></p>
+            <p><b>Account Status:</b> Active</p>
+            <p><b>Login Status:</b> Successfully Logged In</p>
+
+        </div>
+
+        <hr style="margin: 20px 0;">
+
+        <h3>Quick Actions</h3>
+
+        <p>You can manage your account here.</p>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+    <script>
+
+        if (sessionStorage.getItem("loggedIn") !== "true") {
+
+            window.location.href = "login.html";
+
+        }
+        else {
+
+            let username = localStorage.getItem("username");
+
+            document.getElementById("welcome").innerText =
+                "Hello, " + username + "!";
+
+            document.getElementById("username").innerText = username;
+
+        }
+
+        function logout() {
+
+            sessionStorage.removeItem("loggedIn");
+
+            window.location.href = "login.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

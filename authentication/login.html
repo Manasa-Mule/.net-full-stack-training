@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Login</h2>
+
+    <form id="loginForm">
+
+        <input type="text" id="username"
+        placeholder="Enter Username" required>
+
+        <input type="password" id="password"
+        placeholder="Enter Password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <p>Don't have an account?
+        <a href="register.html">Register</a>
+    </p>
+
+</div>
+
+<script>
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let username = document.getElementById("username").value.trim();
+    let password = document.getElementById("password").value;
+
+    let savedUsername = localStorage.getItem("username");
+    let savedPassword = localStorage.getItem("password");
+
+    if (username === savedUsername && password === savedPassword) {
+
+        alert("Login Successful!");
+
+        sessionStorage.setItem("loggedIn", "true");
+
+        window.location.href = "home.html";
+
+    }
+    else {
+
+        document.getElementById("message").innerText =
+            "Invalid Username or Password!";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 300px;
+  background-color: #f1f5ff;
+}
+
+.home h1 {
+  color: #263b80;
+  font-size: 36px;
+}
+
+.home h2 {
+  color: #444;
+}
+
+.home p {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.home button {
+  background-color: #263b80;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}

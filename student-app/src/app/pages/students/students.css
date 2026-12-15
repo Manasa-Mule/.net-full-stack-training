@@ -1,0 +1,26 @@
+
+.students {
+  padding: 30px;
+  text-align: center;
+}
+
+.filters {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.filters a {
+  text-decoration: none;
+  background: #243b55;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}

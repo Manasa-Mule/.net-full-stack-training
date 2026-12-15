@@ -1,19 +1,24 @@
+
 .header {
-  background-color: #263b80;
+  background-color: #243b55;
   color: white;
-  padding: 20px 40px;
+  padding: 15px 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.header nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 25px;
-  font-size: 16px;
+nav {
+  display: flex;
+  gap: 25px;
 }
 
-.header nav a:hover {
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+nav a:hover {
   color: #ffd166;
 }

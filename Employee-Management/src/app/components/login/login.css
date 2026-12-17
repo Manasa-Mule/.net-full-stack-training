@@ -1,0 +1,14 @@
+
+.login-container {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  border: none;
+  border-radius: 12px;
+}

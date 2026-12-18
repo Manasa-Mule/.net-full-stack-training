@@ -1,0 +1,243 @@
+import { Movie } from '../models/movie';
+
+export const movieData: Movie[] = [
+
+  {
+    id: 1,
+    name: 'Pushpa 2',
+    poster: 'https://www.impawards.com/intl/india/2024/posters/pushpa_the_rule__part_two.jpg',
+    language: 'Telugu',
+    genre: 'action thriller',
+    description: 'A powerful story of a red sandalwood smuggler who faces new enemies and challenges while expanding his empire.',
+    releaseDate: new Date('2024-12-05'),
+    duration: 200,
+    ticketPrice: 300,
+    discount: 20,
+    rating: 8.5,
+    availableSeats: 45,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 2,
+    name: 'Devara',
+    poster: 'https://www.impawards.com/intl/india/2024/posters/devara_part_one.jpg',
+    language: 'Telugu',
+    genre: 'action drama',
+    description: 'An exciting coastal action drama about courage, family, fear and the struggle for power.',
+    releaseDate: new Date('2024-09-27'),
+    duration: 178,
+    ticketPrice: 250,
+    discount: 10,
+    rating: 7.8,
+    availableSeats: 30,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 3,
+    name: 'Kalki 2898 AD',
+    poster: 'https://www.impawards.com/intl/india/2024/posters/kalki_2898_ad.jpg',
+    language: 'Telugu',
+    genre: 'sci-fi fantasy',
+    description: 'A futuristic science fiction adventure inspired by Indian mythology and the story of Kalki.',
+    releaseDate: new Date('2024-06-27'),
+    duration: 181,
+    ticketPrice: 350,
+    discount: 15,
+    rating: 8.7,
+    availableSeats: 0,
+    totalSeats: 100,
+    status: 'Housefull'
+  },
+
+  {
+    id: 4,
+    name: 'Amaran',
+    poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqIImBGCDrW2G4ZB7CwuQLg5uK5F3uSalsjBc-4Oj7CQ&s=10',
+    language: 'Tamil',
+    genre: 'biographical drama',
+    description: 'An inspiring story about an army officer, his bravery, sacrifice and his family.',
+    releaseDate: new Date('2024-10-31'),
+    duration: 169,
+    ticketPrice: 220,
+    discount: 5,
+    rating: 8.6,
+    availableSeats: 60,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 5,
+    name: 'Lucky Baskhar',
+    poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42c-du5iVK7RklGe5jqG7Ja5d3l71QYDXbHrMtLZpCA&s',
+    language: 'Telugu',
+    genre: 'crime thriller',
+    description: 'A middle class bank employee enters the world of financial crime in search of a better life.',
+    releaseDate: new Date('2024-10-31'),
+    duration: 150,
+    ticketPrice: 200,
+    discount: 25,
+    rating: 8.2,
+    availableSeats: 25,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 6,
+    name: 'Game Changer',
+    poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBgAFCF9fG4-tDkHrND59z1lKWLotd06lSBiM5CJSsEg&s=10',
+    language: 'Telugu',
+    genre: 'political action',
+    description: 'An honest officer fights corruption and works to bring positive changes to society.',
+    releaseDate: new Date('2027-01-15'),
+    duration: 164,
+    ticketPrice: 300,
+    discount: 0,
+    rating: 0,
+    availableSeats: 100,
+    totalSeats: 100,
+    status: 'Coming Soon'
+  },
+
+  {
+    id: 7,
+    name: 'Sita Ramam',
+    poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFtHWCU1Jr2jRm3W1OW6CraSB-gLCCUE9lQjeC_b3CQ&s=10',
+    language: 'Telugu',
+    genre: 'romantic drama',
+    description: 'A beautiful romantic story about a soldier, a princess and a mysterious letter.',
+    releaseDate: new Date('2022-08-05'),
+    duration: 163,
+    ticketPrice: 180,
+    discount: 10,
+    rating: 8.8,
+    availableSeats: 12,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 8,
+    name: 'The Raja Saab',
+    poster: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMiepNo2mPRqikkaDy3qsv3FaGZVepYbtqo6eu8X2sSg&s=10',
+    language: 'Telugu',
+    genre: 'horror comedy',
+    description: 'A mysterious entertainer mixing horror, comedy and unexpected supernatural events.',
+    releaseDate: new Date('2027-01-09'),
+    duration: 155,
+    ticketPrice: 280,
+    discount: 0,
+    rating: 7.0,
+    availableSeats: 100,
+    totalSeats: 100,
+    status: 'Coming Soon'
+  },
+
+  {
+    id: 9,
+    name: 'Fidaa',
+    poster: 'https://m.media-amazon.com/images/M/MV5BZGU0NjExYTgtMWNiMy00MmMyLWFjYmMtZjkyNzg1Zjg5MTgyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg',
+    language: 'Telugu',
+    genre: 'romantic drama',
+    description: 'A beautiful love story between an NRI boy Varun and a strong-minded Telangana village girl Bhanu, featuring Sai Pallavi and Varun Tej.',
+    releaseDate: new Date('2017-07-21'),
+    duration: 145,
+    ticketPrice: 200,
+    discount: 15,
+    rating: 8.3,
+    availableSeats: 55,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 10,
+    name: 'Shatamanam Bhavati',
+    poster: 'https://image.tmdb.org/t/p/w500/jYlG2qUdmaeCerlbqyJwBYyeF7u.jpg',
+    language: 'Telugu',
+    genre: 'family drama',
+    description: 'A heartwarming family entertainer about relationships, love, family values and the importance of spending time with loved ones.',
+    releaseDate: new Date('2017-01-14'),
+    duration: 135,
+    ticketPrice: 180,
+    discount: 10,
+    rating: 8.0,
+    availableSeats: 70,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 11,
+    name: 'Masooda',
+    poster: 'https://static.toiimg.com/photo/94553178.cms',
+    language: 'Telugu',
+    genre: 'horror thriller',
+    description: 'A terrifying supernatural horror story about a mother and daughter whose lives change after mysterious paranormal incidents.',
+    releaseDate: new Date('2022-11-18'),
+    duration: 160,
+    ticketPrice: 220,
+    discount: 10,
+    rating: 7.8,
+    availableSeats: 35,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 12,
+    name: 'Virupaksha',
+    poster: 'https://images.moviebuff.com/b1dca36a-07d8-49d0-ae20-a7032e7d8f81?w=1000',
+    language: 'Telugu',
+    genre: 'horror mystery thriller',
+    description: 'A mysterious village experiences terrifying supernatural events, and a young man tries to discover the dark secrets behind them.',
+    releaseDate: new Date('2023-04-21'),
+    duration: 146,
+    ticketPrice: 250,
+    discount: 15,
+    rating: 8.0,
+    availableSeats: 40,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 13,
+    name: 'Bhaagamathie',
+    poster: 'https://m.media-amazon.com/images/M/MV5BMGU0NTk2MDctZWZlYi00ODMyLThmZTMtNDVjNWQ3NDM4NjVjXkEyXkFqcGc%40._V1_.jpg',
+    language: 'Telugu',
+    genre: 'supernatural horror thriller',
+    description: 'An officer gets trapped inside a haunted mansion where mysterious supernatural incidents reveal a frightening past.',
+    releaseDate: new Date('2018-01-26'),
+    duration: 138,
+    ticketPrice: 230,
+    discount: 20,
+    rating: 7.0,
+    availableSeats: 28,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+  {
+    id: 14,
+    name: 'Raju Gari Gadhi',
+    poster: 'https://static.digit.in/OTT/v2/images/raju-gari-gadhi-1022611.jpg?tr=w-600',
+    language: 'Telugu',
+    genre: 'horror comedy',
+    description: 'A group of people enter a mysterious haunted house and experience frightening supernatural events mixed with comedy.',
+    releaseDate: new Date('2015-10-22'),
+    duration: 138,
+    ticketPrice: 180,
+    discount: 5,
+    rating: 6.5,
+    availableSeats: 20,
+    totalSeats: 100,
+    status: 'Now Showing'
+  },
+
+];

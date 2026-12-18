@@ -1,0 +1,114 @@
+
+<div class="container my-5" id="movies">
+
+  <div class="text-center mb-4">
+
+    <h2 class="fw-bold">Explore Movies</h2>
+
+    <p class="text-muted">
+      Book your favourite movie tickets online!
+    </p>
+
+  </div>
+
+  <div class="row g-3 mb-4">
+
+    <div class="col-md-4">
+
+      <label class="form-label fw-bold">
+        Filter by Language
+      </label>
+
+      <select class="form-select"
+        [(ngModel)]="selectedLanguage">
+
+        <option value="All">All Languages</option>
+
+        <option *ngFor="let language of languages"
+          [value]="language">
+          {{ language }}
+        </option>
+
+      </select>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <label class="form-label fw-bold">
+        Filter by Status
+      </label>
+
+      <select class="form-select"
+        [(ngModel)]="selectedStatus">
+
+        <option value="All">All Status</option>
+        <option value="Now Showing">Now Showing</option>
+        <option value="Coming Soon">Coming Soon</option>
+        <option value="Housefull">Housefull</option>
+
+      </select>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <label class="form-label fw-bold">
+        Select Show Timing
+      </label>
+
+      <select class="form-select"
+        [(ngModel)]="selectedTiming">
+
+        <option *ngFor="let timing of showTimings"
+          [value]="timing">
+          {{ timing }}
+        </option>
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <div class="alert alert-info">
+    <strong>Selected Show Time:</strong>
+    {{ selectedTiming }}
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-lg-3 col-md-6"
+      *ngFor="let movie of filteredMovies">
+
+      <div (click)="selectedMovie = movie">
+
+        <app-movie-card
+          [movie]="movie"
+          (bookTicket)="bookMovie($event)">
+        </app-movie-card>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div *ngIf="filteredMovies.length === 0"
+    class="alert alert-warning text-center mt-4">
+
+    <h5>No Movies Found!</h5>
+
+    <p>Try selecting a different language or status.</p>
+
+  </div>
+
+  <div *ngIf="selectedMovie" class="mt-5">
+
+    <h4>Selected Movie Information</h4>
+
+    <pre class="bg-light p-3 rounded">{{ selectedMovie | json }}</pre>
+
+  </div>
+
+</div>

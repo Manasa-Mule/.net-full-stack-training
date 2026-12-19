@@ -1,0 +1,104 @@
+<div class="container mt-4 mb-5">
+
+  <h2 class="text-center fw-bold mb-4">
+    Explore TV Shows
+  </h2>
+
+  <div class="input-group mb-4">
+
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search TV shows..."
+      [(ngModel)]="searchName"
+      (keyup.enter)="searchShows()">
+
+    <button class="btn btn-primary" (click)="searchShows()">
+      Search
+    </button>
+
+  </div>
+
+  <div class="row g-3 mb-4">
+
+    <div class="col-md-3">
+      <select class="form-select" [(ngModel)]="selectedLanguage">
+        <option value="">All Languages</option>
+
+        @for (language of languages; track language) {
+          <option [value]="language">{{ language }}</option>
+        }
+      </select>
+    </div>
+
+    <div class="col-md-3">
+      <select class="form-select" [(ngModel)]="selectedGenre">
+        <option value="">All Genres</option>
+
+        @for (genre of genres; track genre) {
+          <option [value]="genre">{{ genre }}</option>
+        }
+      </select>
+    </div>
+
+    <div class="col-md-3">
+      <select class="form-select" [(ngModel)]="selectedRating">
+        <option value="">All Ratings</option>
+        <option value="Outstanding">Outstanding</option>
+        <option value="Excellent">Excellent</option>
+        <option value="Good">Good</option>
+        <option value="Average">Average</option>
+        <option value="Not Rated">Not Rated</option>
+      </select>
+    </div>
+
+    <div class="col-md-3">
+      <select class="form-select" [(ngModel)]="selectedStatus">
+        <option value="">All Status</option>
+        <option value="Running">Running</option>
+        <option value="Ended">Ended</option>
+        <option value="To Be Determined">To Be Determined</option>
+        <option value="In Development">In Development</option>
+      </select>
+    </div>
+
+  </div>
+
+  @if (loading) {
+    <div class="text-center my-5">
+      <div class="spinner-border text-primary" role="status"></div>
+      <p class="mt-2">Loading TV Shows...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="alert alert-danger text-center">
+      {{ errorMessage }}
+    </div>
+  }
+
+  @if (!loading && !errorMessage) {
+
+    @if (filteredShows.length > 0) {
+
+      <div class="row g-4">
+
+        @for (show of filteredShows; track show.id) {
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <app-show-card [show]="show"></app-show-card>
+          </div>
+        }
+
+      </div>
+
+    } @else {
+
+      <div class="alert alert-warning text-center">
+        No Shows Found
+      </div>
+
+    }
+
+  }
+
+</div>

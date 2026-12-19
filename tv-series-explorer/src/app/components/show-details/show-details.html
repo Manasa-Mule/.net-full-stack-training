@@ -1,0 +1,107 @@
+<div class="container mt-5 mb-5">
+
+  @if (loading) {
+    <div class="text-center">
+      <div class="spinner-border text-primary"></div>
+      <p>Loading Show Details...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="alert alert-danger">
+      {{ errorMessage }}
+    </div>
+  }
+
+  @if (show) {
+
+    <div class="card shadow">
+
+      <div class="row g-0">
+
+        <div class="col-md-4">
+
+          @if (show.image?.original) {
+            <img
+              [src]="show.image!.original"
+              class="img-fluid rounded-start details-image"
+              [alt]="show.name">
+          } @else {
+            <div class="no-image">Image Not Available</div>
+          }
+
+        </div>
+
+        <div class="col-md-8">
+
+          <div class="card-body p-4">
+
+            <h2 class="fw-bold">{{ show.name }}</h2>
+
+            <p>
+              <strong>Description:</strong>
+              {{ show.summary | shortDescription:500 }}
+            </p>
+
+            <p>
+              <strong>Language:</strong>
+              {{ show.language || 'Not Available' }}
+            </p>
+
+            <p>
+              <strong>Genres:</strong>
+              {{ show.genres | genreFormat }}
+            </p>
+
+            <p>
+              <strong>Rating:</strong>
+              {{ (show.rating?.average ?? null) | ratingStatus }}
+            </p>
+
+            <p>
+              <strong>Runtime:</strong>
+              {{ show.runtime | runtimeFormat }}
+            </p>
+
+            <p>
+              <strong>Premiered:</strong>
+              {{ show.premiered ? (show.premiered | date:'longDate') : 'Not Available' }}
+            </p>
+
+            <p>
+              <strong>Status:</strong>
+              <span class="badge bg-success">
+                {{ show.status | showStatus }}
+              </span>
+            </p>
+
+            <p>
+              <strong>Official Website:</strong>
+
+              @if (show.officialSite) {
+                <a [href]="show.officialSite" target="_blank">
+                  Visit Website
+                </a>
+              } @else {
+                Not Available
+              }
+
+            </p>
+
+            <a
+              [routerLink]="['/shows', show.id, 'episodes']"
+              class="btn btn-primary mt-3">
+              View Episodes
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  }
+
+</div>

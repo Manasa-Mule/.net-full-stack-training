@@ -1,0 +1,12 @@
+.episode-image {
+  height: 220px;
+  object-fit: cover;
+}
+
+.no-image {
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eeeeee;
+}

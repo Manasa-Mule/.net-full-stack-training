@@ -1,0 +1,12 @@
+.navbar {
+  padding: 15px;
+}
+
+.navbar-brand {
+  font-size: 23px;
+}
+
+.nav-link {
+  margin-left: 15px;
+  font-size: 16px;
+}

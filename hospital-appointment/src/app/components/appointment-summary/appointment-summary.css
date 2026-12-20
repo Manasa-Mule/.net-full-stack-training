@@ -1,0 +1,10 @@
+.summary-card {
+  border: none;
+  border-radius: 12px;
+  min-height: 140px;
+}
+
+.summary-card h1 {
+  font-size: 40px;
+  font-weight: bold;
+}

@@ -1,0 +1,14 @@
+h1 {
+  font-size: 42px;
+}
+
+img {
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}

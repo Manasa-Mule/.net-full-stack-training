@@ -1,0 +1,13 @@
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.text-danger small {
+  display: block;
+  margin-top: 5px;
+}

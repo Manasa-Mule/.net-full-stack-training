@@ -1,0 +1,61 @@
+
+<div class="container mt-4 mb-5">
+
+  <h2 class="text-center text-primary fw-bold mb-4">
+    Hospital Appointment Management
+  </h2>
+
+  <div class="row mb-4">
+
+    <div class="col-md-6 mb-2">
+
+      <button class="btn btn-outline-danger w-100"
+        (click)="clearForm()">
+
+        Clear Appointment Form
+
+      </button>
+
+    </div>
+
+    <div class="col-md-6 mb-2">
+
+      <button class="btn btn-outline-primary w-100"
+        (click)="focusPatientName()">
+
+        Focus Patient Name
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="row">
+
+    <div class="col-lg-6">
+
+      <app-appointment-form
+        (appointmentBooked)="addAppointment($event)">
+      </app-appointment-form>
+
+    </div>
+
+    <div class="col-lg-6">
+
+      <app-appointment-summary
+        [appointments]="appointments">
+      </app-appointment-summary>
+
+    </div>
+
+  </div>
+
+  <hr class="my-5">
+
+  <app-appointment-list
+    [appointments]="appointments"
+    (cancelAppointment)="cancelAppointment($event)">
+  </app-appointment-list>
+
+</div>

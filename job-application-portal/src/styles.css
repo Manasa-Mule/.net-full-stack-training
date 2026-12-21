@@ -1,0 +1,22 @@
+/* You can add global styles to this file, and also import other style files */
+
+body {
+  background-color: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.text-danger {
+  font-size: 13px;
+}

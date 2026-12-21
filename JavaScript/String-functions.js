@@ -1,0 +1,12 @@
+let str="java";
+console.log(str.concat("script"));
+console.log(str);
+console.log(str.charAt(10));
+console.log(str.includes('a'));
+console.log(str.substring(2,4));
+console.log(str.replace('a','A'));
+console.log(str.replaceAll('a','A'));
+console.log(str.indexOf('a'));
+console.log(str.lastIndexOf('a'));
+console.log(str.split("sc"));
+console.log(str.slice(0,4));

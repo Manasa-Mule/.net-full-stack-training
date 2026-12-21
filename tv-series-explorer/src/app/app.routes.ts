@@ -1,7 +1,6 @@
 import { Routes } from '@angular/router';
-
-import { HomeComponent } from './components/home/home';
 import { ShowsComponent } from './components/shows/shows';
+import { HomeComponent } from './components/home/home';
 import { ShowDetailsComponent } from './components/show-details/show-details';
 import { EpisodesComponent } from './components/episodes/episodes';
 
@@ -18,10 +17,7 @@ export const routes: Routes = [
     component: HomeComponent
   },
 
-  {
-    path: 'shows',
-    component: ShowsComponent
-  },
+  { path: 'shows', component: ShowsComponent },
 
   {
     path: 'shows/:id',

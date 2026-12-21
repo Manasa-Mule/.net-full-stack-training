@@ -1,0 +1,56 @@
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 16px 20px;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.form-label {
+  color: #333;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.2);
+}
+
+.btn {
+  border-radius: 7px;
+  font-weight: 500;
+}
+
+.border.rounded {
+  background-color: #fafbff;
+}
+
+.card-header h5 {
+  font-weight: 600;
+}
+
+.invalid-feedback {
+  font-size: 13px;
+}
+
+.form-check-input {
+  cursor: pointer;
+}
+
+textarea {
+  resize: vertical;
+}

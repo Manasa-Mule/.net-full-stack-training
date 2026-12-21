@@ -1,0 +1,12 @@
+
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.html',
+  styleUrl: './app.css',
+  standalone: false
+})
+export class AppComponent {
+  title = 'job-application-portal';
+}

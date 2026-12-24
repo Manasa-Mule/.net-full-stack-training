@@ -1,0 +1,15 @@
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.sourcelink.json
+C:\.Net Full Stack\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+C:\.Net Full Stack\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+C:\.Net Full Stack\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+C:\.Net Full Stack\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+C:\.Net Full Stack\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+C:\.Net Full Stack\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll
